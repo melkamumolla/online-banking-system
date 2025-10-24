@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Banking System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container" id="login-container">
+    <h1 class="logo">💰 Modern Bank</h1>
+    <div class="login-box">
+      <h2>Login to your account</h2>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button id="loginBtn">Login</button>
+      <p class="note">Demo login: <b>user / 1234</b></p>
+    </div>
+  </div>
+
+  <div class="container hidden" id="dashboard">
+    <header>
+      <h1>Welcome, <span id="userDisplay"></span></h1>
+      <button id="logoutBtn">Logout</button>
+    </header>
+
+    <section class="account-section">
+      <div class="card">
+        <h3>Current Balance</h3>
+        <p class="balance" id="balance">$5,000.00</p>
+      </div>
+
+      <div class="card">
+        <h3>Transfer Money</h3>
+        <input type="text" id="transferTo" placeholder="Recipient name" />
+        <input type="number" id="transferAmount" placeholder="Amount" />
+        <button id="transferBtn">Transfer</button>
+      </div>
+    </section>
+
+    <section class="transactions">
+      <h2>Transaction History</h2>
+      <ul id="transactionList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
